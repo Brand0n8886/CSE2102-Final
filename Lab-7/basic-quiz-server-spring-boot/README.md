@@ -1,5 +1,5 @@
 ﻿# basic-quiz-server-spring-boot
-
+>the quiz server checks for empty answers and incorrect answers also ending at a completion page that can returns to home page
 >
 # Run the following commands
 > > Rebuild class files and Spring-boot cache <br />

@@ -1,0 +1,32 @@
+
+[{
+    "id":1,
+    "question": "What is the capital of Connecticut?",
+    "answers": [{ "answer":"Stamford", "isCorrect":false }, { "answer": "Storrs", "isCorrect":false }, { "answer": "Hartford", "isCorrect":true } ]
+  },
+  {
+    "id":2,
+    "question": "What is the square root of 16?",
+    "answers": [{ "answer": "4", "isCorrect":true }, { "answer": "8", "isCorrect":false }, { "answer":"16", "isCorrect":false }]
+  },
+  {
+    "id":3,
+    "question": "What type of number is 101?",
+    "answers": [{ "answer": "prime", "isCorrect":true }, { "answer": "composite", "isCorrect":false }, { "answer":"neigher", "isCorrect":false }, { "answer":"both", "isCorrect":false }]
+  },
+    {
+    "id":4,
+    "question": "What was the name of the first computer worm (1971), defeated by the first antivirus, 'Reaper'?",
+    "answers": [{ "answer": "Creeper", "isCorrect":true}, { "answer": "Mydoom", "isCorrect":false }, { "answer":"WannaCry", "isCorrect":false }, { "answer":"Conficker", "isCorrect":false }]
+  },
+    {
+    "id":5,
+    "question": "In 1511, coffee was first banned in a Saudi Arabian holy city. Which city?",
+    "answers": [{ "answer": "Mecca", "isCorrect":true }, { "answer": "Mina", "isCorrect":false }, { "answer":"Khaybar", "isCorrect":false }, { "answer":"Badr", "isCorrect":false }]
+  },
+    {
+    "id":6,
+    "question": "Which country's flag has a dragon on it?",
+    "answers": [{ "answer": "Bhutan", "isCorrect":true }, { "answer": "China", "isCorrect":false }, { "answer":"Malta", "isCorrect":false }, { "answer":"Sri Lanka", "isCorrect":false }]
+  }
+]

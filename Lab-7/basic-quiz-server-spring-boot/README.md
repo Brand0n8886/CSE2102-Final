@@ -7,7 +7,7 @@
 > mvn dependency:purge-local-repository <br />
 > mvn dependency:tree <br />
 >> mvn spring-boot:run <br />
-# keep the run command running
+# keep the mvn spring-boot:run command running
 > paste /get_question at the end of the test page to access questions
 
 > 

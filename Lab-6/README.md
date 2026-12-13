@@ -9,3 +9,24 @@ The MyRestController has four endpoints a GET / that returns a greeting, a POST 
 | email-address-invalid | @.com | Invalid email address |
 | email-address-invalid | alan@ias | Invalid email address |
 
+README
+
+Run in one terminal ./mvnw spring-boot:run
+
+Then run in a separate terminal 
+
+curl -X POST "http://localhost:8080/say-hi-back?data=Hi_there"
+
+To manually test Password
+curl -X POST -H "Content-Type: application/json" 'http://localhost:8080/PasswordStrength?password=Abcdef123!@#'   
+curl -X POST -H "Content-Type: application/json" 'http://localhost:8080/PasswordStrength?password=ab'
+curl -X POST -H "Content-Type: application/json" 'http://localhost:8080/PasswordStrength?password=HelloWorld'
+
+To manually test email
+curl -X POST -H "Content-Type: application/json" 'http://localhost:8080/email-address-valid?email=alan@ias.edu'   
+curl -X POST -H "Content-Type: application/json" 'http://localhost:8080/email-address-valid?email=alan@iasedu'   
+curl -X POST -H "Content-Type: application/json" 'http://localhost:8080/email-address-valid?email=alan@ias'   
+curl -X POST -H "Content-Type: application/json" 'http://localhost:8080/email-address-valid?email=@.com'   
+
+To test script - run this in another terminal
+./mvnw test

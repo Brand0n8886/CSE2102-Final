@@ -39,3 +39,7 @@ To test script - run this in another terminal
 - Spring Web MVC: `spring-boot-starter-webmvc` (version managed by Spring Boot)
 - Maven: wrapper downloads Maven 3.10.0
 - Thymeleaf: not used
+
+## Architecture
+
+![Lab 6 architecture](architecture.svg)

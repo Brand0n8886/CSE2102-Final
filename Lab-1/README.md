@@ -16,3 +16,7 @@ then run the Junit4 test framework to confirm code is working as written
 - JUnit: 4.13.2
 - Hamcrest Core: 1.3
 - Build/test tooling: manual `javac`/`java` commands; Maven not used
+
+## Architecture
+
+![Lab 1 architecture](architecture.svg)

@@ -77,3 +77,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Create React App tooling (`react-scripts`): 5.0.1
 - npm lockfile: version 3
 - Node.js/npm: versions not pinned in the project
+
+## Architecture
+
+![Lab 8 architecture](architecture.svg)

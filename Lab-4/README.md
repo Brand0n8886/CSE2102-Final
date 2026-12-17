@@ -16,3 +16,7 @@ This is a small Flask web server factors.py that uses /factors endpoint. You use
 - Python: 3.12.1
 - Flask: version not pinned by the project
 - pytest: version not pinned by the project
+
+## Architecture
+
+![Lab 4 architecture](architecture.svg)

@@ -23,3 +23,7 @@ The tests are run from PizzaStoreTest do not require the two libraries hamcrest-
 - JUnit: 4.13.2
 - Exec Maven Plugin: 3.5.0
 - Spring Boot / Thymeleaf / Spring Web: not used
+
+## Architecture
+
+![Lab 3 architecture](architecture.svg)

@@ -24,3 +24,7 @@
 - Thymeleaf: 3.1.2.RELEASE
 - Maven: wrapper script present, but no `.mvn/wrapper/maven-wrapper.properties` is included; Maven version is not pinned
 
+## Architecture
+
+![Lab 7 architecture](architecture.svg)
+

@@ -41,3 +41,7 @@ upon restarting the server, all subscribers will be lost
 - Python: 3.12 (project virtual environment metadata)
 - Flask: version not pinned by the project
 - pytest: used by the test files; version not pinned by the project
+
+## Architecture
+
+![Lab 5 architecture](architecture.svg)

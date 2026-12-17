@@ -1,0 +1,13 @@
+# Compiled Java output
+out/
+bin/
+*.class
+
+# IDE/OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Logs
+*.log

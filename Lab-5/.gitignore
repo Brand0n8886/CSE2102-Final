@@ -1,0 +1,27 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+bin/
+include/
+lib/
+lib64
+pyvenv.cfg
+
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Windows Zone.Identifier alternate data stream artifacts
+*Zone.Identifier
+
+# IDE/OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+*.log

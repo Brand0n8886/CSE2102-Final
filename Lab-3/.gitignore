@@ -1,0 +1,20 @@
+# Maven output
+target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Compiled Java output
+out/
+bin/
+*.class
+
+# IDE/OS files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+
+# Logs
+*.log

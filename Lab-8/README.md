@@ -69,3 +69,11 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
 "# 2024_simple_quiz" 
+
+## Tech stack
+
+- React: 18.3.1
+- React DOM: 18.3.1
+- Create React App tooling (`react-scripts`): 5.0.1
+- npm lockfile: version 3
+- Node.js/npm: versions not pinned in the project

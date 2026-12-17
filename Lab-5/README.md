@@ -35,3 +35,9 @@ Notifying Alan at http://example.com of the new subject: buy IBM
 
 Remember that publisher does not save subscribers to file or database; they are only stored in memory
 upon restarting the server, all subscribers will be lost
+
+## Tech stack
+
+- Python: 3.12 (project virtual environment metadata)
+- Flask: version not pinned by the project
+- pytest: used by the test files; version not pinned by the project

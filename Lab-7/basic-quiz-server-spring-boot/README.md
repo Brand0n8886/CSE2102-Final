@@ -15,3 +15,12 @@
 # For the controller navigate to the following by pasting this
 > /workspaces/CSE2102-Final/Lab-7/basic-quiz-server-spring-boot/src/main/java/com/example/demo/controller/HomeController.java
 
+## Tech stack
+
+- Java: 17
+- Spring Boot: 3.3.5
+- Spring Framework: 6.1.14 (managed by Spring Boot)
+- Spring Web: `spring-boot-starter-web` (version managed by Spring Boot)
+- Thymeleaf: 3.1.2.RELEASE
+- Maven: wrapper script present, but no `.mvn/wrapper/maven-wrapper.properties` is included; Maven version is not pinned
+

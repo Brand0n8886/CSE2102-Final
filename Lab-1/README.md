@@ -9,3 +9,10 @@ then run the main code CarRunner to show the mileage efficiency of a hybrid vehi
 then run the Junit4 test framework to confirm code is working as written
 
 (c) java -cp bin:lib/junit-4.13.2.jar:lib/hamcrest-core-1.3.jar org.junit.runner.JUnitCore u.TestHybridVehicle
+
+## Tech stack
+
+- Java: version not pinned in the project (compiled manually with `javac`)
+- JUnit: 4.13.2
+- Hamcrest Core: 1.3
+- Build/test tooling: manual `javac`/`java` commands; Maven not used

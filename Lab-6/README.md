@@ -30,3 +30,12 @@ curl -X POST -H "Content-Type: application/json" 'http://localhost:8080/email-ad
 
 To test script - run this in another terminal
 ./mvnw test
+
+## Tech stack
+
+- Java: 21
+- Spring Boot: 4.1.2
+- Spring Framework: 7.0.10 (managed by Spring Boot)
+- Spring Web MVC: `spring-boot-starter-webmvc` (version managed by Spring Boot)
+- Maven: wrapper downloads Maven 3.10.0
+- Thymeleaf: not used

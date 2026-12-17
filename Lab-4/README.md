@@ -10,3 +10,9 @@ This is a small Flask web server factors.py that uses /factors endpoint. You use
 #first install the pytest then run the test file
 #python -m pip install pytest
 #python -m pytest factortests.py
+
+## Tech stack
+
+- Python: 3.12.1
+- Flask: version not pinned by the project
+- pytest: version not pinned by the project
